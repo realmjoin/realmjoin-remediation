@@ -1,5 +1,8 @@
 # RealmJoin Remediation Scripts Changelog
 
+## 2026-12-18
+- Updated Remove HP applications
+
 ## 2026-11-27
 - Added Detect Hotpatch bug KB5132043
 

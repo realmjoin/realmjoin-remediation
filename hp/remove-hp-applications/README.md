@@ -15,3 +15,4 @@ Uninstalls the following list of (pre-installed) HP applications if found:
 - HP Wolf Security Application Support for Windows
 - HP Wolf Security Application Support for Chrome*
 - HP One Agent
+- WXP Insights / HP Touchpoint Analytics (with its components and disablement of HP Services Scan)
